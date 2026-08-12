@@ -7,7 +7,7 @@
 **Website: [perank.tivustream.com](https://perank.tivustream.com)** · [Privacy policy](https://perank.tivustream.com/privacy.html)
 
 [![Get it for Firefox](https://img.shields.io/amo/v/perank-results-by-relevance?label=Firefox%20Add-on&logo=firefoxbrowser&logoColor=white&color=ff7139)](https://addons.mozilla.org/firefox/addon/perank-results-by-relevance/)
-&nbsp;![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-in%20review-lightgrey?logo=googlechrome&logoColor=white)
+&nbsp;![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-in%20review-lightgrey?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/perank-search-results-by/fgclbmlpcfcdmjmjnpgcfojkcjapealp)
 
 **Relevance instead of advertising.** PeRank reverses and re-ranks search results, hides sponsored
 ones and helps you dig past the first page.
