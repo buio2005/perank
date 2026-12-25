@@ -7,10 +7,14 @@
 **Sito: [perank.tivustream.com](https://perank.tivustream.com)** · [Informativa privacy](https://perank.tivustream.com/privacy.html)
 
 [![Aggiungi a Firefox](https://img.shields.io/amo/v/perank-results-by-relevance?label=Firefox%20Add-on&logo=firefoxbrowser&logoColor=white&color=ff7139)](https://addons.mozilla.org/firefox/addon/perank-results-by-relevance/)
-&nbsp;![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-in%20revisione-lightgrey?logo=googlechrome&logoColor=white)
+&nbsp;
+[![Aggiungi a Chrome](https://img.shields.io/chrome-web-store/v/fgclbmlpcfcdmjmjnpgcfojkcjapealp?label=Chrome%20Web%20Store&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/perank-search-results-by/fgclbmlpcfcdmjmjnpgcfojkcjapealp)
 
 **Pertinenza al posto della pubblicità.** Inverte e riordina i risultati di ricerca,
 rimuove gli sponsor e ti aiuta a scavare oltre la prima pagina.
+
+PeRank è gratuita e open source, sviluppata da [TivuStream](https://tivustream.com), progetto italiano
+indipendente su privacy e sicurezza online. Non ha nulla a che fare con il PageRank di Google.
 
 
 Estensione per Chromium (Chrome, Edge, Brave, Opera) e Firefox che, sulla pagina dei risultati dei principali motori di ricerca:
@@ -19,7 +23,7 @@ Estensione per Chromium (Chrome, Edge, Brave, Opera) e Firefox che, sulla pagina
 - **riordina i risultati mostrati** in tre modalità — *Originale*, *Inverti*, *Pertinenza* (con badge di punteggio e spiegazione dei criteri al passaggio del mouse);
 - offre, dove possibile, una **ricerca profonda opt-in** per andare oltre la prima pagina (vedi sezione dedicata: cosa aspettarsi, motore per motore).
 
-Lavora **solo sui risultati già presenti nella pagina**: nessuna richiesta automatica, nessuno scraping, nessun rischio di ban o violazione dei termini d'uso. La ricerca profonda è sempre un'azione esplicita dell'utente.
+Lavora **solo sui risultati già presenti nella pagina**: nessuna richiesta automatica, nessuno scraping. La ricerca profonda è sempre un'azione esplicita dell'utente.
 
 ## Motori supportati
 
@@ -28,7 +32,7 @@ Google, Bing, DuckDuckGo, Startpage, Yandex, Brave Search, Ecosia, Yahoo. L'addo
 ## Ricerca profonda: cosa aspettarsi (e perché)
 
 Le funzioni principali — **inversione**, **riordino per pertinenza** e **rimozione degli sponsor** —
-funzionano su **tutti e 8** i motori supportati. La "ricerca profonda" (andare oltre la prima pagina)
+funzionano su **tutti e 8** i motori supportati, ma su Yandex la rimozione degli sponsor non è ancora verificata. La "ricerca profonda" (andare oltre la prima pagina)
 dipende invece da cosa ciascun motore consente di fare in modo pulito, quindi il comportamento cambia:
 
 | Motore | Profondità |
@@ -47,7 +51,8 @@ funzione che inganna. Se in futuro uno di questi motori cambierà, la aggiungere
 ## Installazione
 
 **Firefox — [scaricala da Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/perank-results-by-relevance/)** (revisionata e firmata).
-Chrome / Edge / Brave: presto sul Chrome Web Store (in revisione). Nel frattempo usa la modalità sviluppatore qui sotto.
+
+**Chrome, Edge, Brave e altri browser Chromium — [scaricala dal Chrome Web Store](https://chromewebstore.google.com/detail/perank-search-results-by/fgclbmlpcfcdmjmjnpgcfojkcjapealp)**.
 
 ### Modalità sviluppatore (Chromium)
 
@@ -65,7 +70,7 @@ Chrome / Edge / Brave: presto sul Chrome Web Store (in revisione). Nel frattempo
 4. Fai una ricerca su uno dei motori supportati.
 
 Nota: in Firefox il caricamento temporaneo dura fino alla chiusura del browser. Per un'installazione
-permanente serve la firma di Mozilla via AMO (vedi PROMEMORIA_DISTRIBUZIONE.md). Il manifest include
+permanente serve la firma di Mozilla via AMO. Il manifest include
 gia' `browser_specific_settings.gecko` necessario per Firefox.
 
 ## Impostazioni

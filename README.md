@@ -13,6 +13,9 @@
 **Relevance instead of advertising.** PeRank reverses and re-ranks search results, hides sponsored
 ones and helps you dig past the first page.
 
+PeRank is free and open source, developed by [TivuStream](https://tivustream.com), an independent
+Italian project about online privacy and security. It is not related to Google PageRank.
+
 A browser extension for Chromium (Chrome, Edge, Brave, Opera) and Firefox that, on the results page
 of the major search engines:
 
@@ -22,8 +25,8 @@ of the major search engines:
 - offers, where the engine allows it, an **opt-in deep search** to go beyond page one (see the
   dedicated section: what to expect, engine by engine).
 
-PeRank works **only on the results already present on the page**: no automatic requests, no scraping,
-no risk of bans or terms-of-service violations. Deep search is always an explicit user action.
+PeRank works **only on the results already present on the page**: no automatic requests, no scraping.
+Deep search is always an explicit user action.
 
 ## Supported engines
 
@@ -33,7 +36,7 @@ you are on and applies the right adapter automatically.
 ## Deep search: what to expect (and why)
 
 The core features — **reversing**, **relevance re-ranking** and **ad removal** — work on **all eight**
-supported engines. Deep search (going beyond the first page) instead depends on what each engine
+supported engines, except that ad removal on Yandex is still unverified. Deep search (going beyond the first page) instead depends on what each engine
 allows us to do cleanly, so the behaviour differs:
 
 | Engine | Deep search |
@@ -51,7 +54,8 @@ its promise**: better no feature than a deceptive one. If any of these engines c
 ## Install
 
 **Firefox — [get it from Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/perank-results-by-relevance/)** (reviewed and signed).
-Chrome / Edge / Brave: coming soon to the Chrome Web Store (currently in review). Meanwhile, use developer mode below.
+
+**Chrome, Edge, Brave and other Chromium browsers — [get it from the Chrome Web Store](https://chromewebstore.google.com/detail/perank-search-results-by/fgclbmlpcfcdmjmjnpgcfojkcjapealp)**.
 
 ### Developer mode (Chromium)
 
