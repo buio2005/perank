@@ -147,7 +147,7 @@
     <div class="grid">
       <div class="card"><h3 data-k="how1T">Reverse</h3><p data-k="how1P">Flips the order: the last results come first. The quickest way to see what the ranking was hiding from you.</p></div>
       <div class="card"><h3 data-k="how2T">Relevance</h3><p data-k="how2P">Re-ranks by how well each result actually matches your words — title, URL, snippet — with a visible score and a bonus for authentic sources like forums and wikis.</p></div>
-      <div class="card"><h3 data-k="how3T">No sponsors</h3><p data-k="how3P">Ads and sponsored blocks are removed from the page in every mode, on every supported engine.</p></div>
+      <div class="card"><h3 data-k="how3T">No sponsors</h3><p data-k="how3P">Ads and sponsored blocks are removed from the page in every mode. On Yandex this is not verified yet.</p></div>
     </div>
   </div>
 </section>
@@ -155,7 +155,7 @@
 <section id="engines">
   <div class="wrap">
     <h2 data-k="engTitle">Eight engines, and an honest note</h2>
-    <p data-k="engP">Reversing, relevance re-ranking and ad removal work on <strong>all eight</strong> supported engines: Google, Bing, DuckDuckGo, Startpage, Yandex, Brave, Ecosia, Yahoo. Deep search — going beyond page one — depends on what each engine actually allows:</p>
+    <p data-k="engP">Reversing, relevance re-ranking and ad removal work on <strong>all eight</strong> supported engines: Google, Bing, DuckDuckGo, Startpage, Yandex, Brave, Ecosia, Yahoo. One exception: ad removal on Yandex is still unverified, because no test search returned an ad. Deep search — going beyond page one — depends on what each engine actually allows:</p>
     <table>
       <thead><tr><th data-k="engColA">Engine</th><th data-k="engColB">Deep search</th></tr></thead>
       <tbody>
@@ -193,7 +193,7 @@
 <section id="faq">
   <div class="wrap">
     <h2 data-k="faqTitle">Questions</h2>
-    <details><summary data-k="faq1Q">Does it break the search engines' terms of service?</summary><p data-k="faq1A">No. PeRank only rearranges what the engine already sent to your browser — the same thing a custom stylesheet or a reader mode does. It performs no scraping and no automated querying.</p></details>
+    <details><summary data-k="faq1Q">Does it break the search engines' terms of service?</summary><p data-k="faq1A">PeRank only rearranges what the engine already sent to your browser — the same thing a custom stylesheet or a reader mode does. It performs no scraping and no automated querying. Each search engine sets its own terms and can change them, so if in doubt check the ones of the engine you use.</p></details>
     <details><summary data-k="faq2Q">Will it slow down my searches?</summary><p data-k="faq2A">No. The work happens locally on a page that has already loaded, and it is a matter of milliseconds.</p></details>
     <details><summary data-k="faq3Q">What happens if a search engine changes its layout?</summary><p data-k="faq3A">That single engine may stop being re-ranked until the selectors are updated. Everything is isolated per engine, so a fix touches one small block of configuration — and you can open an issue on GitHub when you spot it.</p></details>
     <details><summary data-k="faq4Q">Is it really free?</summary><p data-k="faq4A">Yes, and it is free software under GPL-3.0: you can use it, study it, modify it and redistribute it. There is nothing to buy and nothing to subscribe to.</p></details>
@@ -244,12 +244,12 @@ var T = {
   how2P:{en:"Re-ranks by how well each result actually matches your words — title, URL, snippet — with a visible score and a bonus for authentic sources like forums and wikis.",
          it:"Riordina in base a quanto ogni risultato corrisponde davvero alle tue parole — titolo, URL, testo — con un punteggio visibile e un bonus alle fonti autentiche come forum e wiki."},
   how3T:{en:"No sponsors", it:"Niente sponsor"},
-  how3P:{en:"Ads and sponsored blocks are removed from the page in every mode, on every supported engine.",
-         it:"Annunci e blocchi sponsorizzati vengono rimossi dalla pagina in ogni modalità, su tutti i motori supportati."},
+  how3P:{en:"Ads and sponsored blocks are removed from the page in every mode. On Yandex this is not verified yet.",
+         it:"Annunci e blocchi sponsorizzati vengono rimossi dalla pagina in ogni modalità. Su Yandex non è ancora verificato."},
 
   engTitle:{en:"Eight engines, and an honest note", it:"Otto motori, e una nota onesta"},
-  engP:{en:"Reversing, relevance re-ranking and ad removal work on <strong>all eight</strong> supported engines: Google, Bing, DuckDuckGo, Startpage, Yandex, Brave, Ecosia, Yahoo. Deep search — going beyond page one — depends on what each engine actually allows:",
-        it:"Inversione, riordino per pertinenza e rimozione degli sponsor funzionano su <strong>tutti e otto</strong> i motori supportati: Google, Bing, DuckDuckGo, Startpage, Yandex, Brave, Ecosia, Yahoo. La ricerca profonda — andare oltre la prima pagina — dipende da cosa ciascun motore permette davvero:"},
+  engP:{en:"Reversing, relevance re-ranking and ad removal work on <strong>all eight</strong> supported engines: Google, Bing, DuckDuckGo, Startpage, Yandex, Brave, Ecosia, Yahoo. One exception: ad removal on Yandex is still unverified, because no test search returned an ad. Deep search — going beyond page one — depends on what each engine actually allows:",
+        it:"Inversione, riordino per pertinenza e rimozione degli sponsor funzionano su <strong>tutti e otto</strong> i motori supportati: Google, Bing, DuckDuckGo, Startpage, Yandex, Brave, Ecosia, Yahoo. Un'eccezione: su Yandex la rimozione degli sponsor non è ancora verificata, perché nessuna ricerca di prova ha mostrato annunci. La ricerca profonda — andare oltre la prima pagina — dipende da cosa ciascun motore permette davvero:"},
   engColA:{en:"Engine", it:"Motore"},
   engColB:{en:"Deep search", it:"Ricerca profonda"},
   engEcosia:{en:"<strong>In page.</strong> One click appends results from the following pages, cleaned and re-ranked.",
@@ -283,8 +283,8 @@ var T = {
 
   faqTitle:{en:"Questions", it:"Domande"},
   faq1Q:{en:"Does it break the search engines' terms of service?", it:"Viola i termini d'uso dei motori di ricerca?"},
-  faq1A:{en:"No. PeRank only rearranges what the engine already sent to your browser — the same thing a custom stylesheet or a reader mode does. It performs no scraping and no automated querying.",
-         it:"No. PeRank riordina soltanto ciò che il motore ha già inviato al tuo browser — la stessa cosa che fa un foglio di stile personalizzato o una modalità lettura. Non fa scraping né interrogazioni automatiche."},
+  faq1A:{en:"PeRank only rearranges what the engine already sent to your browser — the same thing a custom stylesheet or a reader mode does. It performs no scraping and no automated querying. Each search engine sets its own terms and can change them, so if in doubt check the ones of the engine you use.",
+         it:"PeRank riordina soltanto ciò che il motore ha già inviato al tuo browser — la stessa cosa che fa un foglio di stile personalizzato o una modalità lettura. Non fa scraping né interrogazioni automatiche. Ogni motore stabilisce i propri termini e può cambiarli: in caso di dubbio, controlla quelli del motore che usi."},
   faq2Q:{en:"Will it slow down my searches?", it:"Rallenta le ricerche?"},
   faq2A:{en:"No. The work happens locally on a page that has already loaded, and it is a matter of milliseconds.",
          it:"No. Il lavoro avviene in locale su una pagina già caricata, ed è questione di millisecondi."},
