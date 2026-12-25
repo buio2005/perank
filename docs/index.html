@@ -46,6 +46,7 @@
   .btn-ghost{color:var(--ink);border-color:var(--line)}
   .btn-ghost:hover{border-color:var(--navy);text-decoration:none}
   .btn-firefox{background:#ff7139;color:#fff;border-color:#ff7139;display:inline-flex;align-items:center;gap:8px}
+  .btn-chrome{background:var(--navy);color:#fff}
   .btn-firefox:hover{background:#e35b25;border-color:#e35b25;text-decoration:none}
   .btn-firefox svg{display:block}
   .soon{font-size:12px;color:var(--muted);margin-top:12px}
@@ -88,11 +89,11 @@
       </svg>
       PeRank
     </span>
-    <span class="suite" data-k="suiteTag"></span>
+    <span class="suite" data-k="suiteTag">part of the TivuStream suite</span>
     <nav>
       <a href="https://github.com/buio2005/perank">GitHub</a>
-      <a href="privacy.html" data-k="navPrivacy"></a>
-      <button class="langbtn" id="lang" type="button"></button>
+      <a href="privacy.html" data-k="navPrivacy">Privacy</a>
+      <button class="langbtn" id="lang" type="button">🇮🇹 Italiano</button>
     </nav>
   </div>
 </header>
@@ -107,73 +108,74 @@
       <polygon points="80,98 63,74 97,74" fill="#FF4D6D"/>
     </svg>
   </div>
-  <h1 data-k="heroTitle"></h1>
-  <p class="lead" data-k="heroLead"></p>
+  <h1 data-k="heroTitle">Relevance instead of advertising.</h1>
+  <p class="lead" data-k="heroLead">PeRank reverses and re-ranks the results of eight search engines, hides sponsored ones and helps you dig past the first page — where the genuinely useful pages often are.</p>
   <div class="cta">
     <a class="btn btn-firefox" href="https://addons.mozilla.org/firefox/addon/perank-results-by-relevance/">
       <svg width="17" height="17" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M20.5 11H19V7a2 2 0 0 0-2-2h-4V3.5a2.5 2.5 0 0 0-5 0V5H4a2 2 0 0 0-2 2v3.8h1.5a2.2 2.2 0 0 1 0 4.4H2V19a2 2 0 0 0 2 2h3.8v-1.5a2.2 2.2 0 0 1 4.4 0V21H17a2 2 0 0 0 2-2v-4h1.5a2.5 2.5 0 0 0 0-5z"/></svg>
-      <span data-k="ctaFirefox"></span>
+      <span data-k="ctaFirefox">Get it for Firefox</span>
     </a>
-    <a class="btn btn-ghost" href="https://github.com/buio2005/perank" data-k="ctaGithub"></a>
-    <a class="btn btn-ghost" href="#how" data-k="ctaHow"></a>
+    <a class="btn btn-chrome" href="https://chromewebstore.google.com/detail/perank-search-results-by/fgclbmlpcfcdmjmjnpgcfojkcjapealp" data-k="ctaChrome">Get it for Chrome</a>
+    <a class="btn btn-ghost" href="https://github.com/buio2005/perank" data-k="ctaGithub">View on GitHub</a>
+    <a class="btn btn-ghost" href="#how" data-k="ctaHow">How it works</a>
   </div>
-  <p class="soon" data-k="ctaSoon"></p>
+  <p class="soon" data-k="ctaSoon">Free and open source (GPL-3.0). Also works on Edge, Brave and other Chromium browsers.</p>
 
   <div class="mock">
     <div class="mock-row">
       <span class="mock-name">PeRank</span>
-      <span class="pill" data-k="mockOriginal"></span>
-      <span class="pill on" data-k="mockReverse"></span>
-      <span class="pill" data-k="mockRelevance"></span>
-      <span class="pill deep" data-k="mockDeep"></span>
+      <span class="pill" data-k="mockOriginal">Original</span>
+      <span class="pill on" data-k="mockReverse">✓ Reverse</span>
+      <span class="pill" data-k="mockRelevance">Relevance</span>
+      <span class="pill deep" data-k="mockDeep">Load more ↓</span>
     </div>
-    <div class="mock-desc" data-k="mockDesc"></div>
+    <div class="mock-desc" data-k="mockDesc">You are seeing REVERSED results: the ones usually buried at the bottom come first.</div>
   </div>
 </div>
 
 <section id="why">
   <div class="wrap">
-    <h2 data-k="whyTitle"></h2>
-    <p data-k="whyP1"></p>
-    <p data-k="whyP2"></p>
+    <h2 data-k="whyTitle">The first page is not the best page</h2>
+    <p data-k="whyP1">Search engines put sponsored results and heavily SEO-optimised pages at the top. What ranks first is often what is best at ranking — not what best answers your question. The honest review, the forum thread with the real test, the personal blog with hands-on experience: those tend to sit on page five, or ten.</p>
+    <p data-k="whyP2">PeRank does not replace the search engine. It works on the results you already have in front of you, and lets you look at them the other way around.</p>
   </div>
 </section>
 
 <section id="how">
   <div class="wrap">
-    <h2 data-k="howTitle"></h2>
+    <h2 data-k="howTitle">Three ways to look at your results</h2>
     <div class="grid">
-      <div class="card"><h3 data-k="how1T"></h3><p data-k="how1P"></p></div>
-      <div class="card"><h3 data-k="how2T"></h3><p data-k="how2P"></p></div>
-      <div class="card"><h3 data-k="how3T"></h3><p data-k="how3P"></p></div>
+      <div class="card"><h3 data-k="how1T">Reverse</h3><p data-k="how1P">Flips the order: the last results come first. The quickest way to see what the ranking was hiding from you.</p></div>
+      <div class="card"><h3 data-k="how2T">Relevance</h3><p data-k="how2P">Re-ranks by how well each result actually matches your words — title, URL, snippet — with a visible score and a bonus for authentic sources like forums and wikis.</p></div>
+      <div class="card"><h3 data-k="how3T">No sponsors</h3><p data-k="how3P">Ads and sponsored blocks are removed from the page in every mode, on every supported engine.</p></div>
     </div>
   </div>
 </section>
 
 <section id="engines">
   <div class="wrap">
-    <h2 data-k="engTitle"></h2>
-    <p data-k="engP"></p>
+    <h2 data-k="engTitle">Eight engines, and an honest note</h2>
+    <p data-k="engP">Reversing, relevance re-ranking and ad removal work on <strong>all eight</strong> supported engines: Google, Bing, DuckDuckGo, Startpage, Yandex, Brave, Ecosia, Yahoo. Deep search — going beyond page one — depends on what each engine actually allows:</p>
     <table>
-      <thead><tr><th data-k="engColA"></th><th data-k="engColB"></th></tr></thead>
+      <thead><tr><th data-k="engColA">Engine</th><th data-k="engColB">Deep search</th></tr></thead>
       <tbody>
-        <tr><td><strong>Ecosia</strong></td><td data-k="engEcosia"></td></tr>
-        <tr><td><strong>Google, Bing, Yandex, Yahoo</strong></td><td data-k="engBig"></td></tr>
-        <tr><td><strong>DuckDuckGo, Brave, Startpage</strong></td><td data-k="engNone"></td></tr>
+        <tr><td><strong>Ecosia</strong></td><td data-k="engEcosia"><strong>In page.</strong> One click appends results from the following pages, cleaned and re-ranked.</td></tr>
+        <tr><td><strong>Google, Bing, Yandex, Yahoo</strong></td><td data-k="engBig"><strong>New tab.</strong> A discreet note offers to run the same query on an open engine, where results are often very different.</td></tr>
+        <tr><td><strong>DuckDuckGo, Brave, Startpage</strong></td><td data-k="engNone"><strong>Not available.</strong> No button is shown.</td></tr>
       </tbody>
     </table>
-    <p data-k="engHonest"></p>
+    <p data-k="engHonest">Why nothing on those three? They do not expose a reliable way to load further pages. We could force it with fragile tricks, but we would rather show no button at all than one that fails to keep its promise.</p>
   </div>
 </section>
 
 <section id="features">
   <div class="wrap">
-    <h2 data-k="featTitle"></h2>
+    <h2 data-k="featTitle">It learns what you like</h2>
     <div class="grid">
-      <div class="card"><h3 data-k="feat1T"></h3><p data-k="feat1P"></p></div>
-      <div class="card"><h3 data-k="feat2T"></h3><p data-k="feat2P"></p></div>
-      <div class="card"><h3 data-k="feat3T"></h3><p data-k="feat3P"></p></div>
-      <div class="card"><h3 data-k="feat4T"></h3><p data-k="feat4P"></p></div>
+      <div class="card"><h3 data-k="feat1T">👍 / 👎 on domains</h3><p data-k="feat1P">Vote a site, not a single link: every result from that domain moves up or down in the score, from then on.</p></div>
+      <div class="card"><h3 data-k="feat2T">⭐ Gems</h3><p data-k="feat2P">Save the good resources you fished out from deeper pages. They stay in a personal archive inside the extension.</p></div>
+      <div class="card"><h3 data-k="feat3T">Block and boost lists</h3><p data-k="feat3P">Hide certain domains for good, or give your trusted ones permanent priority in the ranking.</p></div>
+      <div class="card"><h3 data-k="feat4T">English and Italian</h3><p data-k="feat4P">The interface follows your browser language, and you can force either one from the popup.</p></div>
     </div>
   </div>
 </section>
@@ -181,31 +183,34 @@
 <section id="privacy">
   <div class="wrap">
     <div class="privacy">
-      <h2 data-k="privTitle"></h2>
-      <p data-k="privP1"></p>
-      <p data-k="privP2"></p>
+      <h2 data-k="privTitle">No data. None at all.</h2>
+      <p data-k="privP1">PeRank has no server. Your settings, your votes and your saved gems live in your browser's local storage, on your device, and are never sent anywhere. There is no analytics, no tracking, no account.</p>
+      <p data-k="privP2">It also makes no requests on its own: it only reworks the results already on the page. The single network request it can make is the one you trigger yourself by clicking the deep search button. The code is open, and you can read all of it.</p>
     </div>
   </div>
 </section>
 
 <section id="faq">
   <div class="wrap">
-    <h2 data-k="faqTitle"></h2>
-    <details><summary data-k="faq1Q"></summary><p data-k="faq1A"></p></details>
-    <details><summary data-k="faq2Q"></summary><p data-k="faq2A"></p></details>
-    <details><summary data-k="faq3Q"></summary><p data-k="faq3A"></p></details>
-    <details><summary data-k="faq4Q"></summary><p data-k="faq4A"></p></details>
+    <h2 data-k="faqTitle">Questions</h2>
+    <details><summary data-k="faq1Q">Does it break the search engines' terms of service?</summary><p data-k="faq1A">No. PeRank only rearranges what the engine already sent to your browser — the same thing a custom stylesheet or a reader mode does. It performs no scraping and no automated querying.</p></details>
+    <details><summary data-k="faq2Q">Will it slow down my searches?</summary><p data-k="faq2A">No. The work happens locally on a page that has already loaded, and it is a matter of milliseconds.</p></details>
+    <details><summary data-k="faq3Q">What happens if a search engine changes its layout?</summary><p data-k="faq3A">That single engine may stop being re-ranked until the selectors are updated. Everything is isolated per engine, so a fix touches one small block of configuration — and you can open an issue on GitHub when you spot it.</p></details>
+    <details><summary data-k="faq4Q">Is it really free?</summary><p data-k="faq4A">Yes, and it is free software under GPL-3.0: you can use it, study it, modify it and redistribute it. There is nothing to buy and nothing to subscribe to.</p></details>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <p data-k="footL1"></p>
-    <p data-k="footL2"></p>
+    <p data-k="footL1">PeRank is free software under <a href="https://github.com/buio2005/perank/blob/main/LICENSE">GPL-3.0</a> · <a href="https://github.com/buio2005/perank">Source code</a> · <a href="privacy.html">Privacy</a></p>
+    <p data-k="footL2">Part of <a href="https://tivustream.com">TivuStream</a>, a privacy-first toolkit.</p>
   </div>
 </footer>
 
 <script>
+/* TESTI DELLA PAGINA (en / it).
+   L'inglese e' scritto anche nell'HTML qui sopra, per i bot che non eseguono JavaScript.
+   Se cambi un testo inglese, cambialo in entrambi i punti: cerca lo stesso data-k. */
 var T = {
   suiteTag:{en:"part of the TivuStream suite", it:"parte della suite TivuStream"},
   navPrivacy:{en:"Privacy", it:"Privacy"},
@@ -213,10 +218,11 @@ var T = {
   heroLead:{en:"PeRank reverses and re-ranks the results of eight search engines, hides sponsored ones and helps you dig past the first page — where the genuinely useful pages often are.",
             it:"PeRank inverte e riordina i risultati di otto motori di ricerca, nasconde gli sponsor e ti aiuta a scavare oltre la prima pagina — dove spesso stanno le pagine davvero utili."},
   ctaFirefox:{en:"Get it for Firefox", it:"Aggiungi a Firefox"},
+  ctaChrome:{en:"Get it for Chrome", it:"Aggiungi a Chrome"},
   ctaGithub:{en:"View on GitHub", it:"Guarda su GitHub"},
   ctaHow:{en:"How it works", it:"Come funziona"},
-  ctaSoon:{en:"Free and open source (GPL-3.0). Chrome version coming soon.",
-           it:"Gratuito e open source (GPL-3.0). Versione Chrome in arrivo."},
+  ctaSoon:{en:"Free and open source (GPL-3.0). Also works on Edge, Brave and other Chromium browsers.",
+           it:"Gratuito e open source (GPL-3.0). Funziona anche su Edge, Brave e altri browser Chromium."},
   mockOriginal:{en:"Original", it:"Originale"},
   mockReverse:{en:"✓ Reverse", it:"✓ Inverti"},
   mockRelevance:{en:"Relevance", it:"Pertinenza"},
